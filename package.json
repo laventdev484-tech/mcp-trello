@@ -1,0 +1,22 @@
+{
+  "name": "trello-mcp-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MVP de integração MCP com Trello para refinamento técnico de cards.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "refine": "npm run build && node dist/index.js refine",
+    "validate:trello": "npm run build && node dist/index.js validate"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.7",
+    "typescript": "^5.7.3"
+  }
+}
